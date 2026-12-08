@@ -1,0 +1,12 @@
+name: Hosted runner control
+on:
+  push:
+    branches: [diagnostics/actions-runner-control-20261208]
+permissions: {}
+jobs:
+  control:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Runner started
+        run: printf 'Hosted runner control passed\n'
